@@ -1,0 +1,37 @@
+.logo{
+    width: 15%;
+    height: 15%;
+    align-content: left;
+    border-radius: 50%;
+}
+.contenu{
+   margin-left: 20%;
+   margin-right: 20%;
+   background-size: cover;
+   font-size:135%;
+   background-image:url(b44f2f556680363f517120eed0010e82.jpg) ;
+   
+}
+
+
+
+button{
+    color: rgb(19, 52, 52);
+}
+
+body {
+  background: linear-gradient(to bottom right, #cfe0e8, #b0c4de);
+  font-family: 'Poppins', sans-serif;
+}
+
+p {
+  margin: 15px 0;
+}
+h1, h2 {
+  color: #003366;
+}
+
+.famille{
+    max-width: 100%;
+    max-height: 100%;
+}
